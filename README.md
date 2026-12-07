@@ -39,7 +39,7 @@ All files are in the repository root (flat layout):
 └── violation_category_counts.csv   # Counts for the 11 violation categories
 └── requirments.txt
 ```
-# Except the Large csv files
+ Except the Large csv files
 
 ## How to Run
 
